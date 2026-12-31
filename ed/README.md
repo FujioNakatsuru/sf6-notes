@@ -46,7 +46,7 @@ flowchart TD
 | 中央・M Upper +39F | KK→+8F | 5MP持続・両受け身投げ |
 | 中央・H Blitz +40F相当 | KK→+9F | 2MK持続・投げ |
 | 中央・中大TC→H Blitz +42F | KK→+11F／Safe Jump候補 | 5HP持続・投げ・Shimmy |
-| 端・M Blitz +39F | 2LP→2LK 空振り→+5F（推定） | 間合い調整・投げ |
+| 端・M Blitz +39F | 2LP→2LK 空振り→+5F | 間合い調整・投げ |
 | 端・M Upper +39F | KK→+8F | 5MP持続・Drive Reversal対策候補 |
 | 端・H Upper +38F相当 | Spark空振り→+5F／4KK→+7F | 打撃・投げ／Dゲージ削り |
 | 端・H Blitz +40F | 2LK×2空振り→+4F（推定） | 打撃・投げ |
