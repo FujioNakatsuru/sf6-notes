@@ -17,7 +17,7 @@
 | Kill Switch Chase | 前方KK中6P | 13–24F入力受付 |
 | Cobra Punch | 6HP | 発生17F、ガード-3F、空中ヒットで叩きつけ、7–19F足元無敵 |
 | Body Blow Combination | 5MP > 5HP | 中大TC |
-| Dash / Backdash | 66 / 44 | 全体19F / 23F |
+| Forward Dash（前方ステップ） / Backdash（後方ステップ） | 66 / 44 | 全体19F / 23F |
 | DR / CDR | パリィから66 / 対応通常技キャンセル | 1本 / 3本 |
 | 通常投げ | LP+LK | 発生5F |
 
