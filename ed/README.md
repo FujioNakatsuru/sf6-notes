@@ -65,6 +65,8 @@ flowchart TD
 
 ## 判断の原則
 
+- [FD-17：崩し](../fundamentals/pressure.md)・[FD-18：守備](../fundamentals/defense.md)・[FD-19：プラン更新](../fundamentals/decision-making.md#fd-19仮説によるゲームプランの更新と人対策)・[FD-20：位置管理](../fundamentals/neutral.md#fd-20画面位置を独立したリターンとして管理する)を共通判断の根拠とする。長い技を見せて得た相手の反応を観察し、相手の主な勝ち筋に応じて距離、攻勢と守備の配分を更新する。
+
 - Flickerの強みは相手のジャンプ・DI・DRへの対応とセットで成立する。技を出す時間と反応を準備する時間を分け、相手の選択肢を制限する（[詳細](neutral.md)／[FD-10・FD-11](../fundamentals/neutral.md)）。
 - Long Game：確殺を優先しつつ、体力リード、SA蓄積、残り時間、画面位置・Dゲージを照合して、攻めるか相手に行動させるかを決める（[FD-12](../fundamentals/decision-making.md)）。
 
