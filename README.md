@@ -4,8 +4,8 @@
 STREET FIGHTER 6の攻略・研究ノート。
 
 ## キャラクター
-- [リュウ](ryu/README.md)
 - [エド](ed/README.md)
+- [リュウ](ryu/README.md)
 
 ## 記録方針
 - 技の用途と狙いを整理する
