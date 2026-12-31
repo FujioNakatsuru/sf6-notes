@@ -42,7 +42,7 @@ flowchart TD
 
 | 締め・位置 | 次の行動 | 狙い |
 | --- | --- | --- |
-| 中央・M Blitz +39F | DR／KK（その場受け身） | 投げ・打撃 |
+| 中央・M Blitz +39F | DR／KK（その場受け身）／66→DR | 投げ・打撃 |
 | 中央・M Upper +39F | KK→+8F | 5MP持続・両受け身投げ |
 | 中央・H Blitz +40F相当 | KK→+9F | 2MK持続・投げ |
 | 中央・中大TC→H Blitz +42F | KK→+11F／Safe Jump候補 | 5HP持続・投げ・Shimmy |
